@@ -1,0 +1,192 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* CORPO DO SITE */
+
+body{
+
+    font-family: Arial, Helvetica, sans-serif;
+    background:#ffffff;
+    color:#ffffff;
+    line-height:1.6;
+
+}
+
+/* CORREÇÃO DO SCROLL DO MENU */
+html{
+    scroll-behavior:smooth;
+    scroll-padding-top:120px;
+}
+
+
+/* MENU */
+
+header{
+
+    background:#142743;
+    color:white;
+    position:sticky;
+    top:0;
+
+}
+
+nav{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+
+}
+
+nav h1{
+
+    font-size:30px;
+
+}
+
+nav ul{
+
+    list-style:none;
+    display:flex;
+    gap:25px;
+
+}
+
+nav a{
+
+    color:#ffffff;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+
+}
+
+nav a:hover{
+
+    color:#136d94;
+
+}
+
+
+/* SEÇÕES */
+
+section{
+
+    max-width:900px;
+    margin:60px auto;
+    padding:40px;
+    background:#142743;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+
+}
+
+h2{
+
+    margin-bottom:20px;
+    color:#ffffff;
+
+}
+
+h3{
+
+    color:#ffffff;
+    margin-top:25px;
+    margin-bottom:10px;
+    font-weight:600;
+
+}
+
+
+p{
+
+    margin-bottom:15px;
+
+}
+
+ul{
+
+    margin-left:20px;
+
+}
+
+
+/* LINKS */
+
+a{
+
+    color:#ffffff;
+    text-decoration:none;
+
+}
+
+a:hover{
+
+    text-decoration:underline;
+
+}
+
+
+/* FORMULÁRIO */
+
+form{
+
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    max-width:400px;
+
+}
+
+input, textarea{
+
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    font-size:14px;
+
+}
+
+textarea{
+
+    resize:none;
+    height:120px;
+
+}
+
+button{
+
+    margin-top:10px;
+    padding:12px;
+    border:none;
+    background:#ffffff;
+    color:#1f2937;
+    font-size:15px;
+    border-radius:6px;
+    cursor:pointer;
+    transition:0.3s;
+
+}
+
+button:hover{
+
+    background:#1f2937;
+
+}
+
+/* RODAPÉ */
+
+footer{
+
+    text-align:center;
+    padding:25px;
+    background:#1f2937;
+    color:white;
+    margin-top:40px;
+
+}
